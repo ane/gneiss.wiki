@@ -3,10 +3,10 @@
 #### 0.1 
 
 - [ ] analysis
-    - [ ] user interactions
+    - [x] user interactions
         - [x] line count (how many lines spoken)
         - [x] word count (how many words spoken)
-        - [ ] kicked and kick count 
+        - [x] kicked and kick count 
     - [ ] general interactions
         - [ ] topic changes
         - [x] word statistics (how often was word x mentioned)
